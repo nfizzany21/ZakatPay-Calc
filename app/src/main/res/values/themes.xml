@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.ZakatPayCalc" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_pastel</item>
+        <item name="colorPrimaryVariant">@color/purple_deep</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/gold_hint</item>
+        <item name="android:statusBarColor">@color/purple_deep</item>
+        <item name="android:navigationBarColor">@color/purple_deep</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+</resources>
