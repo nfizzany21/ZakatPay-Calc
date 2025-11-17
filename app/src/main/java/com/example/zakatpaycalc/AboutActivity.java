@@ -73,7 +73,7 @@ public class AboutActivity extends AppCompatActivity {
             String appUrl = "https://play.google.com/store/apps/details?id=" + getPackageName();
             Intent shareIntent = new Intent(Intent.ACTION_SEND);
             shareIntent.setType("text/plain");
-            shareIntent.putExtra(Intent.EXTRA_TEXT, "Check out this app: " + appUrl);
+            shareIntent.putExtra(Intent.EXTRA_TEXT, "Try this ZakatPay Calculator! " + appUrl);
             startActivity(Intent.createChooser(shareIntent, "Share via"));
             return true;
         }

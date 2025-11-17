@@ -97,12 +97,12 @@ public class MainActivity extends AppCompatActivity implements NavigationView.On
     }
 
     private void shareApp() {
-        String shareUrl = getString(R.string.github_url);
+        String appUrl = "https://play.google.com/store/apps/details?id=" + getPackageName();
 
         Intent intent = new Intent(Intent.ACTION_SEND);
         intent.setType("text/plain");
         intent.putExtra(Intent.EXTRA_SUBJECT, getString(R.string.app_name));
-        intent.putExtra(Intent.EXTRA_TEXT, "Try this ZakatPay Calculator! " + shareUrl);
+        intent.putExtra(Intent.EXTRA_TEXT, "Try this ZakatPay Calculator! " + appUrl);
 
         startActivity(Intent.createChooser(intent, "Share app via"));
     }
